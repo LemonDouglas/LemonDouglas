@@ -1,16 +1,26 @@
-## Hi there 👋
+# Morning, I'm LemonDouglas 🌌
 
-<!--
-**LemonDouglas/LemonDouglas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend engineer · Python & Django
 
-Here are some ideas to get you started:
+I'm a backend engineer. Code is poetry. Writing from Phoenix, United States.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+- 📍 Based in Phoenix, United States
+- 🎯 Interested in side projects and distributed systems
+- 🔭 Currently building a self-hosted dashboard
+- ⚡ Enjoys swimming
+
+## Curious about
+
+- side projects
+- distributed systems
+- testing
+
+## Tech I use
+
+- Swift
+- Elixir
+- Rust & WebAssembly
+- Python
+- TypeScript & Next.js
